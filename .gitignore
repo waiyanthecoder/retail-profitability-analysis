@@ -1,0 +1,23 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code settings
+.vscode/
+
+# Excel temporary files
+~$*
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+
+# Temporary and log files
+*.tmp
+*.log
+
+# Local datasets
+data/raw/*
+data/processed/*
