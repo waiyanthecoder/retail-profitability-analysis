@@ -72,3 +72,15 @@ SELECT
     ROUND(COUNT(DISTINCT r.order_id) * 100.0 / NULLIF(COUNT(DISTINCT o.order_id), 0), 2) AS return_rate
 FROM orders o
 LEFT JOIN returns r ON o.order_id = r.order_id;
+
+
+-- Identify product IDs associated with multiple product names
+
+SELECT
+    product_id,
+    COUNT(DISTINCT product_name) AS unique_product_names,
+    ARRAY_AGG(DISTINCT product_name) AS product_names
+FROM orders
+GROUP BY product_id
+HAVING COUNT(DISTINCT product_name) > 1
+ORDER BY product_id;
