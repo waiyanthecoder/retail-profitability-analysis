@@ -32,3 +32,6 @@ __pycache__/
 # Tableau recovery and temporary files
 *.twbr
 ~$*
+# Tableau temporary files and project archives
+*.twbr
+Retail_Profitability_Project.zip
