@@ -28,3 +28,7 @@ data/processed/*
 # Python cache files
 __pycache__/
 *.pyc
+
+# Tableau recovery and temporary files
+*.twbr
+~$*
